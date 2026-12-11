@@ -1,0 +1,8 @@
+{
+  "name": "Remix Aurum Structure — XAUUSD Strategy Chart",
+  "description": "Professional full-view XAUUSD trading chart with automated RTP, Liquidity Pool, GRBRK, Kink Candle, PDH/PDL/PWH/PWL, and Trend Node area mapping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
